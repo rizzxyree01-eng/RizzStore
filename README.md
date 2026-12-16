@@ -1,170 +1,279 @@
 RIZZSTORE
 
-Marketplace Akun Free Fire
+Premium Free Fire Account Marketplace
 
-Selamat datang di RizzStore, tempat untuk menemukan, melihat, dan memilih akun Free Fire sesuai kebutuhanmu.
-
-RizzStore menghadirkan pengalaman marketplace yang simpel, modern, dan nyaman digunakan. Setiap akun ditampilkan dengan informasi yang jelas agar calon pembeli dapat memeriksa detail sebelum melakukan pembelian.
+RizzStore adalah platform katalog dan marketplace akun Free Fire dengan tampilan modern, minimalis, dan futuristik.
 
 ---
 
-◆ TENTANG RIZZSTORE
+1. FITUR UTAMA
 
-RizzStore adalah marketplace akun Free Fire yang dikelola oleh satu pemilik toko.
+Untuk Pembeli
 
-Kami mengutamakan tampilan yang bersih, informasi produk yang mudah dipahami, serta proses pemesanan yang praktis.
+- Melihat seluruh katalog akun.
+- Mencari akun berdasarkan nama atau spesifikasi.
+- Filter berdasarkan rank dan status.
+- Mengurutkan harga dari termurah hingga termahal.
+- Melihat detail setiap akun.
+- Melihat level, rank, jumlah skin, foto, dan harga.
+- Menambahkan produk ke keranjang.
+- Menghapus produk dari keranjang.
+- Menghitung total belanja otomatis.
+- Mengirim permintaan pemesanan.
+- Menghubungi pengelola toko.
+- Melihat status ketersediaan produk.
 
-Di RizzStore, pengunjung dapat menjelajahi katalog, melihat detail akun, menyimpan pilihan ke keranjang, dan mengirimkan penawaran akun untuk dipertimbangkan.
+Untuk Penjual
 
-◆ FITUR UTAMA
+- Mengirim penawaran akun.
+- Mengisi nama penjual dan kontak.
+- Memasukkan level akun.
+- Memilih rank.
+- Mengisi jumlah skin.
+- Menentukan harga penawaran.
+- Menambahkan deskripsi akun.
+- Menyertakan informasi foto akun.
+- Melihat konfirmasi pengiriman penawaran.
 
-1. Katalog Akun
+Untuk Admin
 
-- Daftar akun Free Fire yang tersedia.
-- Foto dan screenshot akun.
-- Informasi level akun.
-- Informasi rank.
-- Jumlah skin.
-- Harga setiap akun.
-- Status ketersediaan produk.
+- Dashboard pengelolaan toko.
+- Statistik jumlah produk.
+- Statistik akun terjual.
+- Statistik pesanan.
+- Statistik penawaran.
+- Menambahkan produk.
+- Mengedit informasi produk.
+- Menghapus produk.
+- Mengubah status produk.
+- Mengaktifkan kembali produk yang terjual.
+- Melihat daftar pesanan.
+- Memperbarui status pesanan.
+- Melihat penawaran akun.
+- Menerima atau menolak penawaran.
+- Mengatur informasi toko.
+- Mengatur kontak toko.
+- Mengatur informasi pembayaran.
 
-2. Pencarian dan Filter
+---
 
-- Cari akun berdasarkan nama atau informasi produk.
-- Filter berdasarkan rank.
-- Urutkan berdasarkan harga.
-- Temukan akun dengan lebih mudah.
+2. SISTEM KATALOG
 
-3. Detail Produk
+Setiap produk dapat memiliki informasi:
 
-Setiap produk dapat menampilkan:
+Informasi| Keterangan
+Nama akun| Nama produk
+Level| Level akun
+Rank| Peringkat akun
+Skin| Jumlah koleksi skin
+Harga| Harga penjualan
+Foto| Gambar produk
+Deskripsi| Informasi tambahan
+Status| Tersedia atau terjual
 
-- Galeri foto akun.
-- Level akun.
-- Rank akun.
-- Jumlah skin.
-- Harga.
-- Informasi tambahan.
-- Status produk.
+Status produk:
 
-4. Keranjang Belanja
+- Tersedia
+- Terjual
 
-- Tambahkan akun ke keranjang.
-- Periksa daftar pilihan.
-- Lihat total harga.
-- Lanjutkan ke proses pemesanan.
+Produk yang sudah terjual tidak dapat ditambahkan ke keranjang.
 
-5. Penawaran Akun
+---
 
-Pengunjung yang ingin menawarkan akun dapat mengirimkan:
+3. SISTEM PEMESANAN
+
+Alur pemesanan:
+
+1. Pembeli memilih akun.
+2. Pembeli membuka detail akun.
+3. Pembeli menambahkan akun ke keranjang.
+4. Pembeli memeriksa daftar pesanan.
+5. Sistem menghitung total harga.
+6. Pembeli mengirim permintaan pemesanan.
+7. Pengelola toko mengonfirmasi pesanan.
+8. Pembeli mengikuti instruksi pembayaran.
+9. Pengelola memperbarui status pesanan.
+
+Catatan: Pembuatan pesanan belum berarti pembayaran berhasil. Konfirmasi pembayaran harus dilakukan secara terpisah.
+
+---
+
+4. SISTEM PENJUALAN AKUN
+
+Penjual dapat mengirimkan informasi akun melalui formulir penawaran.
+
+Informasi yang diperlukan:
 
 - Nama penjual.
-- Nomor kontak.
+- Kontak penjual.
 - Level akun.
 - Rank akun.
 - Jumlah skin.
-- Harga penawaran.
+- Harga yang ditawarkan.
 - Deskripsi akun.
-- Screenshot sebagai bukti informasi akun.
+- Informasi foto akun.
 
-Setiap penawaran akan ditinjau oleh pemilik RizzStore.
+Setiap penawaran perlu diperiksa sebelum diterima.
 
-6. Panel Pemilik
+Status penawaran:
 
-Panel khusus untuk pengelolaan toko:
-
-- Menambahkan produk.
-- Mengubah informasi produk.
-- Menghapus produk.
-- Mengatur status tersedia atau terjual.
-- Melihat penawaran masuk.
-- Meninjau informasi akun yang ditawarkan.
-
-7. Pembayaran
-
-Informasi pembayaran ditampilkan pada proses pemesanan. Pembayaran manual perlu dikonfirmasi oleh pemilik toko sebelum pesanan dinyatakan selesai.
+- Menunggu pemeriksaan.
+- Diterima.
+- Ditolak.
 
 ---
 
-◆ PANDUAN PEMBELI
+5. DASHBOARD ADMIN
 
-1. Buka halaman RizzStore.
-2. Jelajahi katalog akun.
-3. Gunakan pencarian atau filter.
-4. Buka detail akun yang diminati.
-5. Periksa informasi dan screenshot.
-6. Masukkan akun ke keranjang.
-7. Lanjutkan proses pemesanan.
-8. Ikuti petunjuk pembayaran yang tersedia.
-9. Tunggu konfirmasi dari pemilik toko.
+Dashboard admin digunakan untuk mengelola aktivitas toko.
 
-Penting: Periksa kembali detail akun dan kesepakatan transaksi sebelum melakukan pembayaran.
+Pengelolaan Produk
 
-◆ PANDUAN PENAWARAN AKUN
+- Tambah produk baru.
+- Edit produk.
+- Hapus produk.
+- Tandai produk terjual.
+- Aktifkan kembali produk.
 
-Ingin menawarkan akun Free Fire?
+Pengelolaan Pesanan
 
-1. Buka bagian Jual Akun.
-2. Isi informasi akun dengan benar.
-3. Masukkan harga yang diinginkan.
-4. Lampirkan screenshot akun.
-5. Kirim penawaran.
-6. Tunggu peninjauan dari pemilik RizzStore.
+- Melihat pesanan masuk.
+- Melihat kode pesanan.
+- Melihat daftar produk.
+- Melihat total harga.
+- Memperbarui status pesanan.
 
-Mengirim penawaran tidak berarti akun otomatis diterima atau langsung dipasarkan.
+Pengelolaan Penawaran
 
----
+- Melihat informasi penjual.
+- Memeriksa spesifikasi akun.
+- Menerima penawaran.
+- Menolak penawaran.
 
-◆ KEAMANAN TRANSAKSI
+Pengaturan Toko
 
-Untuk menjaga keamanan bersama:
-
-- Pastikan informasi akun sesuai dengan kondisi sebenarnya.
-- Jangan memberikan kata sandi atau kode OTP melalui kolom publik.
-- Periksa kembali nominal pembayaran.
-- Simpan bukti komunikasi dan pembayaran.
-- Jangan melakukan pembayaran di luar kesepakatan yang telah dikonfirmasi.
-- Pastikan status produk sebelum melakukan transaksi.
-
-RizzStore tidak meminta pengunjung membagikan kata sandi akun pribadi melalui formulir penawaran.
-
-◆ STATUS PRODUK
-
-Status| Keterangan
-Tersedia| Akun masih ditawarkan
-Terjual| Akun sudah tidak tersedia
-Dalam Peninjauan| Informasi produk sedang diperiksa
+- Nama toko.
+- Kontak toko.
+- Nomor pembayaran DANA.
+- Pengumuman toko.
 
 ---
 
-◆ KOMITMEN RIZZSTORE
+6. KEAMANAN
 
-RizzStore berupaya menyediakan:
+Keamanan merupakan bagian penting dari RizzStore.
 
-- Informasi produk yang jelas.
-- Katalog yang tertata.
-- Navigasi yang mudah digunakan.
-- Pengalaman belanja yang nyaman.
-- Pengelolaan produk yang teratur.
-- Komunikasi transaksi yang transparan.
+Ketentuan keamanan:
 
-Kami ingin menjadikan RizzStore sebagai marketplace yang mudah dipahami dan nyaman digunakan.
+- Akses admin hanya untuk pemilik yang berwenang.
+- Jangan menyimpan password admin di JavaScript publik.
+- Gunakan autentikasi backend.
+- Gunakan aturan akses database.
+- Validasi seluruh input pengguna.
+- Jangan membagikan informasi login.
+- Periksa informasi akun sebelum transaksi.
+- Jangan mengirimkan pembayaran ke kontak yang belum diverifikasi.
 
----
-
-◆ INFORMASI
-
-Nama: RizzStore
-Kategori: Marketplace Akun Free Fire
-Pengelola: Pemilik RizzStore
-Wilayah layanan: Indonesia
+Penting: GitHub Pages hanya menyediakan hosting statis. Autentikasi admin, database bersama, penyimpanan foto, dan sinkronisasi data memerlukan backend tambahan.
 
 ---
 
-<p align="center">RIZZSTORE
+7. PANDUAN PEMBELI
 
-Find Your Account. Make Your Move.
+Sebelum melakukan transaksi:
 
-© 2026 RizzStore. All rights reserved.
+1. Periksa detail akun.
+2. Pastikan spesifikasi sesuai.
+3. Periksa harga.
+4. Tanyakan informasi yang belum jelas.
+5. Pastikan kontak penjual benar.
+6. Simpan bukti komunikasi dan transaksi.
 
-</p>
+Jangan memberikan password akun pribadi atau kode verifikasi kepada pihak lain.
+
+---
+
+8. PANDUAN PENGELOLA
+
+Sebelum menerbitkan produk:
+
+- Pastikan informasi produk benar.
+- Pastikan foto sesuai dengan akun.
+- Periksa harga.
+- Periksa status akun.
+- Pastikan akun memang boleh diperjualbelikan.
+- Jangan menerbitkan informasi yang belum diverifikasi.
+
+Setiap pesanan perlu diperiksa sebelum ditandai selesai.
+
+---
+
+9. STATUS IMPLEMENTASI
+
+Fitur| Status
+Tampilan responsif| Tersedia
+Animasi antarmuka| Tersedia
+Katalog produk| Tersedia
+Pencarian produk| Tersedia
+Filter dan pengurutan| Tersedia
+Detail produk| Tersedia
+Keranjang| Tersedia
+Formulir penawaran| Tersedia
+Dashboard lokal| Tersedia
+Pengelolaan produk lokal| Tersedia
+Data lintas perangkat| Perlu backend
+Login admin aman| Perlu backend
+Upload foto ke server| Perlu backend
+Pembayaran otomatis| Belum tersedia
+Verifikasi pembayaran otomatis| Belum tersedia
+
+---
+
+10. PANDUAN PEMASANGAN
+
+1. Buka repository RizzStore.
+2. Pastikan file utama tersedia.
+3. Pastikan nama file sesuai.
+4. Buka menu Settings.
+5. Pilih Pages.
+6. Pilih sumber deployment dari branch utama.
+7. Simpan pengaturan.
+8. Tunggu proses deployment.
+9. Buka alamat website yang diberikan GitHub Pages.
+
+File utama:
+
+- "README.md" — dokumentasi proyek.
+- "index.html" — struktur website.
+- "style.css" — tampilan dan animasi.
+- "script.js" — interaksi dan fungsi website.
+
+---
+
+11. PENGEMBANGAN SELANJUTNYA
+
+Fitur yang direncanakan untuk pengembangan berikutnya:
+
+- Database online.
+- Login admin dengan autentikasi.
+- Penyimpanan foto produk.
+- Sinkronisasi data antarperangkat.
+- Riwayat transaksi lengkap.
+- Status pesanan yang lebih terperinci.
+- Notifikasi pesanan baru.
+- Manajemen stok.
+- Sistem ulasan pembeli.
+- Favorit produk.
+- Statistik penjualan.
+- Laporan transaksi.
+- Backup dan pemulihan data.
+- Integrasi payment gateway resmi.
+- Panel pengaturan toko yang lebih lengkap.
+
+---
+
+RIZZSTORE
+
+Premium Free Fire Account Marketplace.
+
+Modern. Minimal. Secure by design.
