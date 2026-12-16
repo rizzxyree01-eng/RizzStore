@@ -1,0 +1,661 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="RizzStore — Marketplace akun Free Fire dengan katalog, detail produk, dan layanan pembelian.">
+  <title>RizzStore — Premium Account Marketplace</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-brand">R</div>
+    <p>RIZZSTORE</p>
+    <span class="loading-indicator"></span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <a href="#home" class="brand" aria-label="RizzStore Home">
+        <span class="brand-symbol">R</span>
+        <span class="brand-name">RIZZ<span>STORE</span></span>
+      </a>
+
+      <nav class="main-navigation" id="primaryNav">
+        <a href="#home">Beranda</a>
+        <a href="#catalog">Katalog</a>
+        <a href="#how-it-works">Cara Kerja</a>
+        <a href="#sell-account">Jual Akun</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-cart" id="cartButton" type="button">
+          Keranjang
+          <span id="cartCount">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menuButton"
+          type="button" aria-label="Buka menu"
+          aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero-section" id="home">
+      <div class="hero-content">
+
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          PREMIUM DIGITAL MARKETPLACE
+        </div>
+
+        <h1>
+          Temukan akun
+          <span>yang tepat.</span>
+        </h1>
+
+        <p class="hero-description">
+          Jelajahi pilihan akun Free Fire, periksa detailnya,
+          dan temukan koleksi yang sesuai dengan gaya bermainmu.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#catalog" class="button button-primary">
+            Jelajahi Katalog <span>↗</span>
+          </a>
+
+          <a href="#how-it-works" class="button button-secondary">
+            Lihat Cara Kerja <span>→</span>
+          </a>
+        </div>
+
+        <div class="hero-information">
+          <span>RIZZSTORE / 2026</span>
+          <span>SELECTED ACCOUNT COLLECTION</span>
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <span>RS — 001</span>
+            <span>ACCOUNT COLLECTION</span>
+          </div>
+
+          <div class="hero-logo">R</div>
+
+          <div class="hero-card-bottom">
+            <span>CURATED DIGITAL GOODS</span>
+            <span>RIZZSTORE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE INFORMATION -->
+    <section class="store-overview" aria-label="Informasi toko">
+      <div class="overview-item">
+        <strong id="overviewProductCount">0</strong>
+        <span>Produk tersedia</span>
+      </div>
+
+      <div class="overview-item">
+        <strong id="overviewSoldCount">0</strong>
+        <span>Akun terjual</span>
+      </div>
+
+      <div class="overview-item">
+        <strong>24/7</strong>
+        <span>Akses katalog</span>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="catalog-section section-container" id="catalog">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">KOLEKSI PILIHAN</span>
+          <h2>Jelajahi katalog.</h2>
+          <p>Pilih akun berdasarkan spesifikasi dan anggaranmu.</p>
+        </div>
+
+        <span class="catalog-total">
+          <strong id="productTotal">0</strong> Produk
+        </span>
+      </div>
+
+      <!-- SEARCH -->
+      <div class="catalog-toolbar">
+
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search"
+            placeholder="Cari nama, level, atau rank..."
+            autocomplete="off">
+        </label>
+
+        <div class="filter-controls">
+
+          <select id="rankFilter" aria-label="Filter rank">
+            <option value="">Semua Rank</option>
+            <option value="Bronze">Bronze</option>
+            <option value="Silver">Silver</option>
+            <option value="Gold">Gold</option>
+            <option value="Platinum">Platinum</option>
+            <option value="Diamond">Diamond</option>
+            <option value="Heroic">Heroic</option>
+            <option value="Master">Master</option>
+          </select>
+
+          <select id="statusFilter" aria-label="Filter stok">
+            <option value="">Semua Status</option>
+            <option value="available">Tersedia</option>
+            <option value="sold">Terjual</option>
+          </select>
+
+          <select id="sortFilter" aria-label="Urutkan produk">
+            <option value="">Terbaru</option>
+            <option value="low">Harga Terendah</option>
+            <option value="high">Harga Tertinggi</option>
+            <option value="level">Level Tertinggi</option>
+          </select>
+
+        </div>
+      </div>
+
+      <div class="active-filters" id="activeFilters"></div>
+
+      <!-- PRODUCT GRID -->
+      <div class="product-grid" id="productList">
+        <div class="catalog-loading">
+          Memuat koleksi RizzStore...
+        </div>
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <span class="empty-symbol">R</span>
+        <h3>Produk tidak ditemukan.</h3>
+        <p>Coba ubah kata pencarian atau filter.</p>
+      </div>
+
+    </section>
+
+    <!-- WHY RIZZSTORE -->
+    <section class="advantages-section section-container">
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">RIZZSTORE STANDARD</span>
+          <h2>Pengalaman yang lebih baik.</h2>
+        </div>
+      </div>
+
+      <div class="advantages-grid">
+
+        <article class="advantage-card">
+          <span class="advantage-number">01</span>
+          <h3>Detail transparan</h3>
+          <p>Informasi level, rank, koleksi, dan harga ditampilkan pada setiap produk.</p>
+        </article>
+
+        <article class="advantage-card">
+          <span class="advantage-number">02</span>
+          <h3>Katalog terorganisir</h3>
+          <p>Temukan akun dengan pencarian dan filter yang praktis.</p>
+        </article>
+
+        <article class="advantage-card">
+          <span class="advantage-number">03</span>
+          <h3>Informasi transaksi</h3>
+          <p>Periksa rincian produk dan konfirmasi sebelum menyelesaikan pembelian.</p>
+        </article>
+
+        <article class="advantage-card">
+          <span class="advantage-number">04</span>
+          <h3>Layanan pemilik</h3>
+          <p>Hubungi pengelola toko melalui kontak resmi yang tersedia.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="process-section section-container" id="how-it-works">
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">PROSES PEMBELIAN</span>
+          <h2>Empat langkah sederhana.</h2>
+        </div>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card">
+          <span>01</span>
+          <h3>Pilih akun</h3>
+          <p>Temukan akun dari katalog yang tersedia.</p>
+        </article>
+
+        <article class="process-card">
+          <span>02</span>
+          <h3>Periksa detail</h3>
+          <p>Perhatikan spesifikasi, foto, dan harga produk.</p>
+        </article>
+
+        <article class="process-card">
+          <span>03</span>
+          <h3>Konfirmasi</h3>
+          <p>Pastikan stok dan rincian pembelian bersama pemilik toko.</p>
+        </article>
+
+        <article class="process-card">
+          <span>04</span>
+          <h3>Selesaikan transaksi</h3>
+          <p>Ikuti petunjuk pembayaran dan proses penyerahan yang disepakati.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SELL ACCOUNT -->
+    <section class="sell-section section-container" id="sell-account">
+      <div class="sell-content">
+        <span class="section-eyebrow">SELL YOUR ACCOUNT</span>
+        <h2>Punya akun untuk dijual?</h2>
+        <p>
+          Kirim informasi akun dan foto pendukung.
+          Pengelola toko akan meninjau penawaranmu.
+        </p>
+      </div>
+
+      <form class="offer-form" id="offerForm">
+
+        <div class="form-grid">
+
+          <label>
+            Nama penjual
+            <input type="text" name="seller"
+              placeholder="Nama kamu" required maxlength="80">
+          </label>
+
+          <label>
+            Kontak
+            <input type="text" name="contact"
+              placeholder="Nomor kontak" required maxlength="30">
+          </label>
+
+          <label>
+            Level akun
+            <input type="number" name="level"
+              min="1" max="999" placeholder="Contoh: 65" required>
+          </label>
+
+          <label>
+            Rank
+            <select name="rank" required>
+              <option value="">Pilih rank</option>
+              <option>Bronze</option>
+              <option>Silver</option>
+              <option>Gold</option>
+              <option>Platinum</option>
+              <option>Diamond</option>
+              <option>Heroic</option>
+              <option>Master</option>
+            </select>
+          </label>
+
+          <label>
+            Jumlah skin
+            <input type="number" name="skins"
+              min="0" placeholder="Jumlah skin" required>
+          </label>
+
+          <label>
+            Harga yang diinginkan
+            <input type="number" name="price"
+              min="0" placeholder="Harga dalam rupiah" required>
+          </label>
+
+        </div>
+
+        <label>
+          Deskripsi akun
+          <textarea name="description" rows="5"
+            placeholder="Jelaskan koleksi dan informasi akun..."
+            required maxlength="1500"></textarea>
+        </label>
+
+        <label class="upload-field">
+          <span>Foto dan screenshot akun</span>
+          <input type="file" name="images"
+            accept="image/*" multiple required>
+          <small>Pilih foto yang jelas dan sesuai kondisi akun.</small>
+        </label>
+
+        <div class="form-feedback" id="offerFeedback"
+          aria-live="polite"></div>
+
+        <button class="button button-primary" type="submit">
+          Kirim Penawaran <span>→</span>
+        </button>
+
+      </form>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section section-container" id="faq">
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">INFORMASI</span>
+          <h2>Pertanyaan umum.</h2>
+        </div>
+      </div>
+
+      <details class="faq-item">
+        <summary>Bagaimana cara membeli akun?</summary>
+        <p>Pilih produk, periksa detail, lalu hubungi pengelola untuk konfirmasi stok dan transaksi.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Bagaimana cara menjual akun?</summary>
+        <p>Isi formulir penawaran dan sertakan foto pendukung untuk ditinjau.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Apakah semua akun selalu tersedia?</summary>
+        <p>Tidak. Periksa status stok pada halaman detail produk sebelum melakukan transaksi.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Bagaimana pembayaran dilakukan?</summary>
+        <p>Ikuti instruksi pembayaran resmi dari pengelola setelah pesanan dikonfirmasi.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-main">
+
+      <a href="#home" class="brand footer-brand">
+        <span class="brand-symbol">R</span>
+        <span class="brand-name">RIZZ<span>STORE</span></span>
+      </a>
+
+      <p>Premium account marketplace.</p>
+
+      <nav class="footer-links">
+        <a href="#catalog">Katalog</a>
+        <a href="#how-it-works">Cara Kerja</a>
+        <a href="#sell-account">Jual Akun</a>
+        <a href="#faq">Bantuan</a>
+      </nav>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 RizzStore. All rights reserved.</span>
+      <span>PLAY YOUR WAY.</span>
+    </div>
+  </footer>
+
+  <!-- PRODUCT DETAIL DIALOG -->
+  <dialog class="modal-dialog product-dialog" id="productDialog">
+    <div class="modal-header">
+      <span>DETAIL PRODUK</span>
+      <button type="button" class="modal-close"
+        data-close-dialog="productDialog" aria-label="Tutup">×</button>
+    </div>
+
+    <div id="productDetailContent" class="product-detail-content"></div>
+  </dialog>
+
+  <!-- CART DIALOG -->
+  <dialog class="modal-dialog cart-dialog" id="cartDialog">
+    <div class="modal-header">
+      <span>KERANJANG BELANJA</span>
+      <button type="button" class="modal-close"
+        id="closeCart" aria-label="Tutup">×</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="empty-state" id="cartEmpty">
+      <p>Keranjang masih kosong.</p>
+    </div>
+
+    <div class="cart-summary">
+      <span>Total sementara</span>
+      <strong id="cartTotal">Rp0</strong>
+    </div>
+
+    <button class="button button-primary button-full"
+      id="checkoutButton" type="button">
+      Lanjutkan Checkout
+    </button>
+  </dialog>
+
+  <!-- ADMIN LOGIN DIALOG -->
+  <dialog class="modal-dialog admin-login-dialog" id="adminDialog">
+    <div class="modal-header">
+      <span>RIZZSTORE PRIVATE ACCESS</span>
+      <button type="button" class="modal-close"
+        data-close-dialog="adminDialog" aria-label="Tutup">×</button>
+    </div>
+
+    <div class="admin-login-content" id="adminLoginContent">
+      <div class="admin-mark">R</div>
+      <span class="section-eyebrow">OWNER AUTHENTICATION</span>
+      <h2>Admin access.</h2>
+      <p>Area khusus pengelola resmi RizzStore.</p>
+
+      <form id="adminLogin" autocomplete="on">
+        <label>
+          Username
+          <input type="text" id="adminUsername"
+            name="username" autocomplete="username"
+            required>
+        </label>
+
+        <label>
+          Password
+          <input type="password" id="adminPassword"
+            name="password" autocomplete="current-password"
+            required>
+        </label>
+
+        <label class="two-factor-field" id="twoFactorField" hidden>
+          Kode verifikasi
+          <input type="text" id="adminTwoFactor"
+            inputmode="numeric" autocomplete="one-time-code">
+        </label>
+
+        <div id="adminFeedback" class="form-feedback"
+          aria-live="polite"></div>
+
+        <button class="button button-primary button-full"
+          type="submit">
+          Masuk Dashboard
+        </button>
+      </form>
+
+      <p class="security-note">
+        Akses admin dilindungi autentikasi server.
+        Tidak tersedia pendaftaran admin publik.
+      </p>
+    </div>
+  </dialog>
+
+  <!-- ADMIN DASHBOARD -->
+  <section class="admin-dashboard" id="adminPanel" hidden>
+
+    <div class="admin-topbar">
+      <a href="#home" class="brand">
+        <span class="brand-symbol">R</span>
+        <span class="brand-name">RIZZ<span>ADMIN</span></span>
+      </a>
+
+      <div class="admin-top-actions">
+        <span class="admin-session-label">OWNER SESSION</span>
+        <button type="button" id="adminLogout"
+          class="button button-secondary">
+          Keluar
+        </button>
+      </div>
+    </div>
+
+    <div class="admin-layout">
+
+      <aside class="admin-sidebar">
+        <span class="section-eyebrow">MANAGEMENT</span>
+
+        <nav class="admin-navigation">
+          <a href="#adminOverview">Ringkasan</a>
+          <a href="#adminProductSection">Produk</a>
+          <a href="#adminOrderSection">Pesanan</a>
+          <a href="#adminOfferSection">Penawaran</a>
+          <a href="#adminSettingsSection">Pengaturan</a>
+        </nav>
+      </aside>
+
+      <div class="admin-main">
+
+        <section class="admin-section" id="adminOverview">
+          <span class="section-eyebrow">STORE OVERVIEW</span>
+          <h1>Dashboard.</h1>
+          <p>Ringkasan aktivitas toko RizzStore.</p>
+
+          <div class="admin-stat-grid">
+            <article class="admin-stat-card">
+              <span>Produk aktif</span>
+              <strong id="activeProductCount">0</strong>
+            </article>
+
+            <article class="admin-stat-card">
+              <span>Produk terjual</span>
+              <strong id="soldProductCount">0</strong>
+            </article>
+
+            <article class="admin-stat-card">
+              <span>Penawaran baru</span>
+              <strong id="offerCount">0</strong>
+            </article>
+
+            <article class="admin-stat-card">
+              <span>Pesanan baru</span>
+              <strong id="orderCount">0</strong>
+            </article>
+          </div>
+        </section>
+
+        <!-- PRODUCT MANAGEMENT -->
+        <section class="admin-section" id="adminProductSection">
+          <div class="admin-section-heading">
+            <div>
+              <span class="section-eyebrow">INVENTORY</span>
+              <h2>Kelola produk.</h2>
+            </div>
+          </div>
+
+          <form id="productForm" class="admin-product-form">
+
+            <input type="hidden" name="productId">
+
+            <label>
+              Nama produk
+              <input name="name" type="text"
+                placeholder="Nama akun" required>
+            </label>
+
+            <label>
+              Level
+              <input name="level" type="number"
+                min="1" required>
+            </label>
+
+            <label>
+              Rank
+              <select name="rank" required>
+                <option value="">Pilih rank</option>
+                <option>Bronze</option>
+                <option>Silver</option>
+                <option>Gold</option>
+                <option>Platinum</option>
+                <option>Diamond</option>
+                <option>Heroic</option>
+                <option>Master</option>
+              </select>
+            </label>
+
+            <label>
+              Jumlah skin
+              <input name="skins" type="number"
+                min="0" required>
+            </label>
+
+            <label>
+              Harga
+              <input name="price" type="number"
+                min="0" required>
+            </label>
+
+            <label>
+              Foto produk
+              <input name="image" type="file"
+                accept="image/*">
+            </label>
+
+            <label class="full-field">
+              Deskripsi
+              <textarea name="description" rows="4"
+                required></textarea>
+            </label>
+
+            <div class="admin-form-actions">
+              <button type="submit" class="button button-primary">
+                Simpan Produk
+              </button>
+
+              <button type="button" id="cancelProductEdit"
+                class="button button-secondary">
+                Batal Edit
+              </button>
+            </div>
+
+          </form>
+
+          <div id="adminProducts" class="admin-products-list"></div>
+        </section>
+
+        <!-- ORDER MANAGEMENT -->
+        <section class="admin-section" id="adminOrderSection">
+          <span class="section-eyebrow">TRANSACTION MANAGEMENT</span>
+          <h2>Pesanan.</h2>
+          <div id="adminOrders" class="admin-orders-list">
+            <p>Belum ada pesanan.</p>
+          </div>
+        </section>
+
+        <!-- OFFER MANAGEMENT -->
+        <section class="admin-section" id="adminOfferSection">
+          <span class="sectio
